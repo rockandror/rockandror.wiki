@@ -1,1 +1,1 @@
-Welcome to the (rockandror.com)[www.rockandror.com] wiki!
+Welcome to the [rockandror.com](http://rockandror.com) wiki!
