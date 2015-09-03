@@ -1,3 +1,5 @@
+## Flow
+
 * Creamos un issue
 * Creamos un rama con el numero de issue. Por ejemplo: widget-33 ó admin_reservations-34
 * Hacemos commits como siempre y los subimos a esa rama
